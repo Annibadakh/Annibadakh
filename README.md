@@ -74,10 +74,4 @@ const aniket = {
   </picture>
 </p>
 
-### `$ git log --graph --all`
-
-<p align="center">
-  <img alt="Aniket Badakh's GitHub contribution graph" src="https://ghchart.rshah.org/annibadakh" width="100%">
-</p>
-
 <p align="center"><sub><code>$ exit</code> · thanks for stopping by. <a href="https://annibadakh.github.io/my-portfolio/#contact">Get in touch →</a></sub></p>
