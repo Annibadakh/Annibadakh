@@ -22,18 +22,18 @@ text{font:16px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation 
 @media (prefers-reduced-motion:reduce){*{animation-duration:0s!important;animation-delay:0s!important}}
 </style>
 <defs><clipPath id="win"><rect x="1" y="1" width="878" height="298" rx="12"/></clipPath></defs>
-<rect x=".5" y=".5" width="879" height="299" rx="12" fill="#18171F" stroke="#2A2833"/>
-<path d="M12.5 .5h855a12 12 0 0 1 12 12v27.5H.5V12.5a12 12 0 0 1 12-12z" fill="#100F14"/>
-<line x1=".5" y1="40" x2="879.5" y2="40" stroke="#2A2833"/>
+<rect x=".5" y=".5" width="879" height="299" rx="12" fill="#151b23" stroke="#3d444d"/>
+<path d="M12.5 .5h855a12 12 0 0 1 12 12v27.5H.5V12.5a12 12 0 0 1 12-12z" fill="#0d1117"/>
+<line x1=".5" y1="40" x2="879.5" y2="40" stroke="#3d444d"/>
 <circle cx="24" cy="20" r="6" fill="#FF5F57"/><circle cx="44" cy="20" r="6" fill="#FEBC2E"/><circle cx="64" cy="20" r="6" fill="#28C840"/>
-<text x="440.0" y="25" text-anchor="middle" fill="#A3A0B2" style="font-size:13px">aniket@dev: ~</text>
+<text x="440.0" y="25" text-anchor="middle" fill="#9198a1" style="font-size:13px">aniket@dev: ~</text>
 <g clip-path="url(#win)">
-<g class="l1"><text x="28" y="84"><tspan fill="#AE9CFF">aniket@dev</tspan><tspan fill="#A3A0B2">:~$ </tspan><tspan fill="#ECEAF3">whoami</tspan></text><rect class="cv1" x="173.5" y="66" width="880" height="24" fill="#18171F"/></g>
-<text class="l2" x="28" y="114"><tspan fill="#ECEAF3" font-weight="700">Aniket Badakh</tspan><tspan fill="#A3A0B2"> · Software Engineer @ FirstCry</tspan></text>
-<g class="l3"><text x="28" y="144"><tspan fill="#AE9CFF">aniket@dev</tspan><tspan fill="#A3A0B2">:~$ </tspan><tspan fill="#ECEAF3">cat focus.txt</tspan></text><rect class="cv3" x="173.5" y="126" width="880" height="24" fill="#18171F"/></g>
-<text class="l4" x="28" y="174"><tspan fill="#A3A0B2">Backend &amp; full-stack · Node.js · TypeScript · React · SQL · AWS</tspan></text>
-<g class="l5"><text x="28" y="204"><tspan fill="#AE9CFF">aniket@dev</tspan><tspan fill="#A3A0B2">:~$ </tspan><tspan fill="#ECEAF3">./portfolio --open</tspan></text><rect class="cv5" x="173.5" y="186" width="880" height="24" fill="#18171F"/></g>
-<text class="l6" x="28" y="234"><tspan fill="#5CC4F2">→ </tspan><tspan fill="#AE9CFF">annibadakh.github.io/my-portfolio</tspan></text>
-<g class="end"><text x="28" y="264"><tspan fill="#AE9CFF">aniket@dev</tspan><tspan fill="#A3A0B2">:~$ </tspan></text><rect class="cur" x="175.5" y="248" width="10" height="20" rx="1" fill="#AE9CFF"/></g>
+<g class="l1"><text x="28" y="84"><tspan fill="#3fb950">aniket@dev</tspan><tspan fill="#9198a1">:~$ </tspan><tspan fill="#f0f6fc">whoami</tspan></text><rect class="cv1" x="173.5" y="66" width="880" height="24" fill="#151b23"/></g>
+<text class="l2" x="28" y="114"><tspan fill="#f0f6fc" font-weight="700">Aniket Badakh</tspan><tspan fill="#9198a1"> · Software Engineer @ FirstCry</tspan></text>
+<g class="l3"><text x="28" y="144"><tspan fill="#3fb950">aniket@dev</tspan><tspan fill="#9198a1">:~$ </tspan><tspan fill="#f0f6fc">cat focus.txt</tspan></text><rect class="cv3" x="173.5" y="126" width="880" height="24" fill="#151b23"/></g>
+<text class="l4" x="28" y="174"><tspan fill="#9198a1">Backend &amp; full-stack · Node.js · TypeScript · React · SQL · AWS</tspan></text>
+<g class="l5"><text x="28" y="204"><tspan fill="#3fb950">aniket@dev</tspan><tspan fill="#9198a1">:~$ </tspan><tspan fill="#f0f6fc">./portfolio --open</tspan></text><rect class="cv5" x="173.5" y="186" width="880" height="24" fill="#151b23"/></g>
+<text class="l6" x="28" y="234"><tspan fill="#4493f8">→ </tspan><tspan fill="#4493f8">annibadakh.github.io/my-portfolio</tspan></text>
+<g class="end"><text x="28" y="264"><tspan fill="#3fb950">aniket@dev</tspan><tspan fill="#9198a1">:~$ </tspan></text><rect class="cur" x="175.5" y="248" width="10" height="20" rx="1" fill="#3fb950"/></g>
 </g>
 </svg>
