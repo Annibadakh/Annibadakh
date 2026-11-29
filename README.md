@@ -1,104 +1,77 @@
-<h1 align="center">Hi 👋, I'm Badakh Aniket</h1>
-<h3 align="center">Aspiring Software Developer from India</h3>
-
-<p align="justify">
-Full-Stack Developer skilled in React.js, Node.js, Spring Boot, MySQL, and MongoDB, building scalable applications with real-time data handling. 
-Experienced in RESTful APIs, role-based access, payment gateway integration, automated notifications, and CI/CD deployment using Docker/Kubernetes 
-on cloud platforms. Proficient in designing reusable UI components, responsive interfaces, and optimized backend logic to enhance efficiency, 
-with a strong focus on Agile development and delivering high-quality solutions.
-</p>
-
-<img align="right" alt="Profile" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif" width="300">
-
-- 🌱 I'm currently learning **TypeScript**
-
-- 👨‍💻 All of my projects are available at  
-  👉 http://annibadakh.github.io/my-portfolio
-
-- 💬 Ask me about  
-  **Javascript, React.js, Node.js, Express.js, Tailwind CSS, MongoDB, MySQL, Java, Python, Deployment, Payment Gateway, Notification System (WhatsApp, DLT, Email, Push Notification), Frontend, Backend**
-
-- 📫 Reach me at: **aniketbadakh1212@gmail.com**
-
----
-
-### 🚀 Deployed Projects
-1. <a href="https://dnyangangaeducation.com/" target="_blank">Dnyanganga Education</a>  
-2. <a href="https://yuvatech-computers.org.in/" target="_blank">Yuvatech Computers</a>  
-3. <a href="https://sanjivanifootball.netlify.app/" target="_blank">Football Tournament Manager</a>  
-4. <a href="https://drone-survey-management.netlify.app/" target="_blank">Drone Survey Platform</a>  
-5. <a href="https://app-note-taking.netlify.app/" target="_blank">Note Taking App</a>  
-
----
-
-### 🧠 Problem Solving
-<p>
-  <a href="https://leetcode.com/u/xLjp90tolx/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode" />
-  </a>
-</p>
-
----
-
-### 📜 Certifications
-<p>
-  <a href="https://www.coursera.org/learner/aniket-badakh" target="_blank">
-    <img src="https://img.shields.io/badge/Coursera-Certifications-blue?logo=coursera" />
-  </a>
-</p>
-
----
-
-### 📄 Resume
-👉 https://drive.google.com/file/d/1F4lTlS-manSQkBbts1nYZu-yReRlX0D5/view
-
----
-
-### 🤝 Connect with me
-<p align="left">
-<a href="https://linkedin.com/in/aniket-badakh" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+<a href="https://annibadakh.github.io/my-portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+    <img alt="Terminal: whoami prints Aniket Badakh, Software Engineer at FirstCry" src="./assets/terminal-dark.svg" width="100%">
+  </picture>
 </a>
-<a href="https://instagram.com/aniket__17_00" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" />
-</a>
+
+<p align="center">
+  <a href="https://annibadakh.github.io/my-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-annibadakh.github.io-6A45F5?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/aniket-badakh"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-aniket--badakh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://leetcode.com/u/xLjp90tolx/"><img alt="LeetCode" src="https://img.shields.io/badge/leetcode-300%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"></a>
+  <a href="mailto:aniketbadakh1212@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
----
+### `$ cat aniket.ts`
 
-### 🛠️ Languages and Tools
-<p align="left">
+```ts
+const aniket = {
+  role: "Software Engineer",
+  company: "FirstCry.com",
+  focus: ["Backend", "Full-stack", "Event-driven AWS"],
+  stack: ["Node.js", "TypeScript", "React", "SQL", "AWS"],
+  approach: "Own it end to end: requirements → tests → QA/UAT → deploy → support",
+  currently: "Building internal CMS tools for a multi-country e-commerce platform",
+  portfolio: "https://annibadakh.github.io/my-portfolio",
+} as const;
+```
 
-<!-- Languages -->
-<strong>Languages:</strong><br/>
-<img src="https://skillicons.dev/icons?i=js,java,python,c" /><br/><br/>
+### `$ ls ~/projects --featured`
 
-<!-- Frontend -->
-<strong>Frontend:</strong><br/>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" /><br/><br/>
+| Project | What it does | Impact | Links |
+|---|---|---|---|
+| **PrepPortal** | Exam platform for Dnyanganga Education with an event-driven WhatsApp pipeline (SQS → Lambda → WhatsApp) | **5,000+** students · **1,000+** messages per batch | [Live](https://dnyangangaeducation.com/) · [Code](https://github.com/Annibadakh/dnyanganga-eduaction-frontend) · [Case study](https://annibadakh.github.io/my-portfolio/case-studies/prepportal-messaging/) |
+| **Maidaan** | Football tournament manager: registrations, Razorpay payments verified on the server, live scores, four role-based dashboards | **400+** users at a live event | [Live](https://maidaanapp.netlify.app/) · [Code](https://github.com/Annibadakh/football-tournament-manager-frontend) · [Case study](https://annibadakh.github.io/my-portfolio/case-studies/football-tournament-manager/) |
+| **AI Personal CFO** | Categorises UPI and bank spending and forecasts balances; Llama 3 explains, deterministic code calculates | **1–12** month forecasts | Private |
 
-<!-- Backend -->
-<strong>Backend:</strong><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" /><br/><br/>
+<sub>More projects on the <a href="https://annibadakh.github.io/my-portfolio/#projects">portfolio</a>.</sub>
 
-<!-- Database -->
-<strong>Database:</strong><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" /><br/><br/>
+### `$ git log --oneline --career`
 
-<!-- Tools -->
-<strong>Tools & Platforms:</strong><br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,docker,linux" />
+```diff
++ 2026-08  feat: Software Developer I @ FirstCry.com         CMS tools · PHP · MySQL · PostgreSQL · Node.js
++ 2026-01  feat: Software Developer Intern @ Netwin          TypeScript · React · Node.js · JWT · SOAP
++ 2025-06  feat: Freelance developer @ Dnyanganga Education  PrepPortal · AWS SQS · Lambda · EventBridge
++ 2025-05  feat: Summer Intern @ Celebal Technologies
++ 2024-05  feat: SDE Intern @ TwinsisTech
+! 2022-11  init: B.Tech IT, Sanjivani College of Engineering · CGPA 8.6
+```
 
+### `$ cat achievements.log`
+
+```text
+[publication]  Co-author, Wiley book chapter on Quantum Machine Learning (2025)
+[design]       Smart Water Dispenser, Registered Design No. 454830-001
+[copyright]    Portable AI Security Pod for Event Surveillance, LD-20395/2025-CO
+[award]        2nd place, Hack-A-Bot Hackathon (UiPath)
+[award]        NPTEL Python for Data Science, Top 5%
+[practice]     300+ LeetCode problems
+```
+
+### `$ cat stack.txt`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,tailwind,php,laravel,py,fastapi,mysql,postgres,mongodb,aws,git,postman&perline=8&theme=light">
+    <img alt="JavaScript, TypeScript, Node.js, Express, React, Tailwind CSS, PHP, Laravel, Python, FastAPI, MySQL, PostgreSQL, MongoDB, AWS, Git, Postman" src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,tailwind,php,laravel,py,fastapi,mysql,postgres,mongodb,aws,git,postman&perline=8&theme=dark">
+  </picture>
 </p>
 
----
+### `$ git log --graph --all`
 
-### 📊 GitHub Stats
-<p>
-  <img src="https://ghchart.rshah.org/annibadakh" />
+<p align="center">
+  <img alt="Aniket Badakh's GitHub contribution graph" src="https://ghchart.rshah.org/6A45F5/annibadakh" width="100%">
 </p>
 
-<details>
-  <summary>📊 Detailed GitHub Activity</summary>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=annibadakh&theme=react-dark" />
-</details>
+<p align="center"><sub><code>$ exit</code> · thanks for stopping by. <a href="https://annibadakh.github.io/my-portfolio/#contact">Get in touch →</a></sub></p>
