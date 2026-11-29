@@ -40,12 +40,12 @@ const aniket = {
 ### `$ git log --oneline --career`
 
 ```diff
-+ 2026-08  feat: Software Developer I @ FirstCry.com         CMS tools · PHP · MySQL · PostgreSQL · Node.js
-+ 2026-01  feat: Software Developer Intern @ Netwin          TypeScript · React · Node.js · JWT · SOAP
-+ 2025-06  feat: Freelance developer @ Dnyanganga Education  PrepPortal · AWS SQS · Lambda · EventBridge
-+ 2025-05  feat: Summer Intern @ Celebal Technologies
-+ 2024-05  feat: SDE Intern @ TwinsisTech
-! 2022-11  init: B.Tech IT, Sanjivani College of Engineering · CGPA 8.6
++ 2026-08  Software Developer I @ FirstCry.com
++ 2026-01  Software Developer Intern @ Netwin Infosolutions
++ 2025-06  Freelance Developer @ Dnyanganga Education
++ 2025-05  Summer Intern @ Celebal Technologies
++ 2024-05  SDE Intern @ TwinsisTech
+! 2022-11  B.Tech IT @ Sanjivani College of Engineering · CGPA 8.6
 ```
 
 ### `$ cat achievements.log`
@@ -63,7 +63,7 @@ const aniket = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,tailwind,php,laravel,py,fastapi,mysql,postgres,mongodb,aws,git,postman&perline=8&theme=light">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cnodejs%2Cexpress%2Creact%2Ctailwind%2Cphp%2Claravel%2Cpy%2Cfastapi%2Cmysql%2Cpostgres%2Cmongodb%2Caws%2Cgit%2Cpostman&perline=8&theme=light">
     <img alt="JavaScript, TypeScript, Node.js, Express, React, Tailwind CSS, PHP, Laravel, Python, FastAPI, MySQL, PostgreSQL, MongoDB, AWS, Git, Postman" src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,tailwind,php,laravel,py,fastapi,mysql,postgres,mongodb,aws,git,postman&perline=8&theme=dark">
   </picture>
 </p>
