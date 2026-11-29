@@ -13,6 +13,12 @@
   <a href="mailto:aniketbadakh1212@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+### `$ open https://annibadakh.github.io/my-portfolio`
+
+<a href="https://annibadakh.github.io/my-portfolio/">
+  <img alt="Preview of Aniket Badakh's portfolio: Software Engineer, Node.js, TypeScript, React, SQL, AWS" src="https://annibadakh.github.io/my-portfolio/og-image.png" width="100%">
+</a>
+
 ### `$ cat aniket.ts`
 
 ```ts
